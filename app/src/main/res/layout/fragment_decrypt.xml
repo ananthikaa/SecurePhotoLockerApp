@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/decrypt_fragment"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Spinner
+        android:id="@+id/fileSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:spinnerMode="dropdown"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/keyInputDecrypt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter 16-character key"
+        android:inputType="textPassword"
+        android:maxLength="16"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/decryptButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Decrypt Image"
+        android:layout_marginBottom="16dp" />
+
+    <ImageView
+        android:id="@+id/decryptedImageView"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="Decrypted image preview"
+        android:background="#DDD" />
+
+</LinearLayout>
